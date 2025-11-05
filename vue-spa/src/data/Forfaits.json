@@ -1,0 +1,108 @@
+{
+  "forfaits": [
+    {
+      "id": 1,
+      "nom": "Séjour à Paris",
+      "description": "Visite culturelle, musées et croisière sur la Seine.en amoureux ou bien en famille",
+      "prix": 1299,
+      "categorie": "Culture",
+      "image": "https://media.istockphoto.com/id/2052531938/fr/photo/panorama-panoramique-de-la-tour-eiffel-de-la-seine-et-du-pont-dend%C3%A9na-%C3%A0-paris-france.webp?a=1&b=1&s=612x612&w=0&k=20&c=n6r8gGiY_xJz7HdpyFdb6lUVvBjEtzkzmC4Mkreb1DI="
+    },
+    {
+      "id": 2,
+      "nom": "Soleil à Cancún",
+      "description": "7 jours tout inclus sur la plage pour des vacances inoubliables et des souvenirs que vous garderez.",
+      "prix": 2300,
+      "categorie": "Plage",
+      "image": "https://media.istockphoto.com/id/520408263/fr/photo/panorama-de-plage-%C3%A0-canc%C3%BAn-mexique.webp?a=1&b=1&s=612x612&w=0&k=20&c=UIjmY4vn6l_LVgLHwsxbbCXa8quE978PtViLo0YeBOM="
+    },
+    {
+      "id": 3,
+      "nom": "Aventure au Costa Rica",
+      "description": "Randonnées, tyroliennes et découverte de la jungles si vous ettes un amoureux d'aventures.",
+      "prix": 1599,
+      "categorie": "Aventure",
+      "image": "https://images.unsplash.com/photo-1602190630787-ad7cb65afa78?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGNvc3RhJTIwcmljYXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": 5,
+      "nom": "Plage à Bali",
+      "description": "Séjour détente sur des plages paradisiaques,pour partager des moments de bonheur.",
+      "prix": 1399,
+      "categorie": "Plage",
+      "image": "https://images.unsplash.com/photo-1604999333679-b86d54738315?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1025"
+    },
+    {
+      "id": 6,
+      "nom": "Safari en Afrique du Sud",
+      "description": "Observation des animaux sauvages dans leur habitat naturel.",
+      "prix": 2499,
+      "categorie": "Aventure",
+      "image": "https://plus.unsplash.com/premium_photo-1664302700221-bd1549347986?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1179"
+    },
+    {
+      "id": 7,
+      "nom": "Croisière en Méditerranée",
+      "description": "Découverte des îles et villes côtières en bateau,et profiter du soleil.",
+      "prix": 1699,
+      "categorie": "Croisière",
+      "image": "https://media.istockphoto.com/id/992943278/photo/amalfitan-coast-with-cruise-liner.jpg?s=612x612&w=0&k=20&c=fssn1I6EYChqEedZXW0a8a3DM4AEkIvYbQouAfqF4Y0="
+    },
+    {
+      "id": 9,
+      "nom": "Randonnée dans les Alpes",
+      "description": "Excursions en montagne avec guide expérimenté.",
+      "prix": 1099,
+      "categorie": "Aventure",
+      "image": "https://media.istockphoto.com/id/1358569473/fr/photo/groupe-de-randonn%C3%A9e-dans-la-vall%C3%A9e-dumbalfaelle-sur-grossvenediger-avec-vue-sur-la-montagne.webp?a=1&b=1&s=612x612&w=0&k=20&c=sp7wPG8JwbqjbmmOR6fqWyhGsb3VhuvulxblrgTbo5k="
+    },
+    {
+      "id": 10,
+      "nom": "Plage à Hawaï",
+      "description": "Relaxation et activités nautiques dans les îles paradisiaques.",
+      "prix": 1599,
+      "categorie": "Plage",
+      "image": "https://media.istockphoto.com/id/2194806605/fr/photo/sunrise-sea-beach-sunset-tropical-island-beautiful-dawn-ocean-landscape-palm-tree-leaves-sun.webp?a=1&b=1&s=612x612&w=0&k=20&c=-ChwYBsIOdpuzktDM3oetqifAu7pUai0yK4mbujYP8Y="
+    },
+    {
+      "id": 11,
+      "nom": "Voyage au Mexique",
+      "description": "Découverte du Mexique : culture, plages et gastronomie.",
+      "prix": 1299,
+      "categorie": "Plage",
+      "image": "https://media.istockphoto.com/id/2074112035/fr/photo/plage-de-tulum-et-ruines-mayas-mexique.webp?a=1&b=1&s=612x612&w=0&k=20&c=pzqaBYtfr9IjACnuPc4i4mdVTmXnFP5cs_Cx13hxUbY="
+    },
+    {
+      "id": 12,
+      "nom": "République Dominicaine",
+      "description": "Séjour tout inclus dans les Caraïbes.",
+      "prix": 1999,
+      "categorie": "Plage",
+      "image": "https://plus.unsplash.com/premium_photo-1691675469394-f843e044e340?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTEzfHxydXBpYmxpcXVlJTIwZG9taW5jYWluZSUyMHBsYWdlfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=500cuba"
+    },
+    {
+      "id": 13,
+      "nom": "Voyage à Cuba",
+      "description": "Découverte de La Havane, plages et culture cubaine.",
+      "prix": 1699,
+      "categorie": "Culture",
+      "image": "https://images.unsplash.com/photo-1583691837385-84f8b6ca9ebf?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687"
+    },
+    {
+      "id": 14,
+      "nom": "Destinations Sud",
+      "description": "Croisière dans les Caraïbes et les îles du Sud.",
+      "prix": 2399,
+      "categorie": "Croisière",
+      "image": "https://images.unsplash.com/photo-1548574505-5e239809ee19?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y3JvaXNpZXJlJTIwYXV4JTIwY2FyYWliZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=500"
+    },
+    {
+      "id": 15,
+      "nom": "Îles grecques et Italie",
+      "description": "Visitez Santorin, Mykonos et Rome lors d’une croisière inoubliable.",
+      "prix": 5600,
+      "categorie": "Croisière",
+      "image": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=80"
+    }
+  ]
+}
